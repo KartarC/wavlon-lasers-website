@@ -756,3 +756,7 @@ Append one entry per completed unit of work. Newest entries go first. This file 
 - Added AW-18520923229 to shared consent-gated loader, retaining existing GA4/GTM configuration and denied advertising consent signals. No conversion label or Ads conversion event added.
 - Sanitized Ads page/referrer URLs, production-only Ads loading and once-only initialization. Updated disclosures for cookieless signals. No account/tag merge or campaign action.
 - Four analytics tests and 73-route SEO checks pass. Publication requires reviewed PR; not deployed.
+
+### 2026-12-18 - Codex - Week 1 Google indexing and search listings
+
+Updated sheet category, UltraCut and tower decision guidance, homepage and automation links/copy, Double Chuck and BLT listings, dual exchange article and eight sitemap dates. Search Console initially showed the first three discovered without indexing. SEO and 390/1440px layout checks passed. Branch codex/indexing-dec18 from a557326. Production and Google follow-up pending at commit.

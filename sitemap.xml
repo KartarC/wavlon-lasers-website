@@ -4,7 +4,7 @@
   <!-- Homepage -->
   <url>
     <loc>https://wavlonlasers.com/</loc>
-    <lastmod>2026-10-14</lastmod>
+    <lastmod>2026-12-18</lastmod>
     <changefreq>weekly</changefreq>
     <priority>1.0</priority>
   </url>
@@ -20,7 +20,7 @@
   <!-- Sheet Cutting -->
   <url>
     <loc>https://wavlonlasers.com/machines/fiber-laser-sheet-cutting</loc>
-    <lastmod>2026-10-15</lastmod>
+    <lastmod>2026-12-18</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.85</priority>
   </url>
@@ -38,7 +38,7 @@
   </url>
   <url>
     <loc>https://wavlonlasers.com/machines/fiber-laser-sheet-cutting/ultra-cut-series</loc>
-    <lastmod>2026-10-14</lastmod>
+    <lastmod>2026-12-18</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
@@ -52,7 +52,7 @@
   </url>
   <url>
     <loc>https://wavlonlasers.com/machines/fiber-laser-tube-cutting/double-chuck</loc>
-    <lastmod>2026-10-15</lastmod>
+    <lastmod>2026-12-18</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
@@ -66,13 +66,13 @@
   <!-- Automation -->
   <url>
     <loc>https://wavlonlasers.com/machines/fiber-laser-automation</loc>
-    <lastmod>2026-09-29</lastmod>
+    <lastmod>2026-12-18</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.85</priority>
   </url>
   <url>
     <loc>https://wavlonlasers.com/machines/fiber-laser-automation/tower-system</loc>
-    <lastmod>2026-10-14</lastmod>
+    <lastmod>2026-12-18</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.75</priority>
   </url>
@@ -116,7 +116,7 @@
   </url>
   <url>
     <loc>https://wavlonlasers.com/technologies/laser-heads/selection-guide</loc>
-    <lastmod>2026-10-15</lastmod>
+    <lastmod>2026-12-18</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
@@ -352,7 +352,7 @@
   </url>
   <url><loc>https://wavlonlasers.com/blog</loc><lastmod>2026-10-14</lastmod></url>
   <url><loc>https://wavlonlasers.com/blog/category/dual-exchange-tables</loc><lastmod>2026-10-04</lastmod></url>
-  <url><loc>https://wavlonlasers.com/blog/dual-exchange-table-fiber-laser-cutting</loc><lastmod>2026-10-14</lastmod></url>
+  <url><loc>https://wavlonlasers.com/blog/dual-exchange-table-fiber-laser-cutting</loc><lastmod>2026-12-18</lastmod></url>
 <url><loc>https://wavlonlasers.com/blog/fiber-laser-buying-guide-canadian-regions</loc><lastmod>2026-10-04</lastmod></url>
 <url><loc>https://wavlonlasers.com/blog/fiber-laser-quote-checklist-canada</loc><lastmod>2026-10-15</lastmod></url>
 <url><loc>https://wavlonlasers.com/blog/category/canadian-buyers</loc><lastmod>2026-10-04</lastmod></url>
