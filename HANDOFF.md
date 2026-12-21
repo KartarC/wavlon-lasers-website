@@ -1,3 +1,3 @@
-# Canadian equipment planning — December 20, 2026
+# Cutting economics — December 20, 2026
 
-Codex branch codex/week4-canadian-pricing. Verify three new routes and resubmit the 79-URL sitemap after release. Public prices are December 2026 third-party listings for 2027 budgets. Recheck sources before updating figures. ROI assumes steady volume and excludes financing and taxes. Week 3 deployed and sitemap accepted.
+Codex branch codex/week5-source-gas-cost. Verify both new URLs and the existing plasma guide on release, then submit the 81-URL sitemap. Raycus is a reference only. Cost examples are illustrative CAD scenarios. Week 4 deployed and sitemap accepted.

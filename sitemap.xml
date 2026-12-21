@@ -238,7 +238,7 @@
   <!-- Laser Sources -->
   <url>
     <loc>https://wavlonlasers.com/technologies/laser-sources</loc>
-    <lastmod>2026-10-14</lastmod>
+    <lastmod>2026-12-20</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
@@ -256,7 +256,7 @@
   </url>
   <url>
     <loc>https://wavlonlasers.com/technologies/laser-sources/compare</loc>
-    <lastmod>2026-09-29</lastmod>
+    <lastmod>2026-12-20</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
@@ -357,7 +357,7 @@
 <url><loc>https://wavlonlasers.com/blog/fiber-laser-quote-checklist-canada</loc><lastmod>2026-10-15</lastmod></url>
 <url><loc>https://wavlonlasers.com/blog/category/canadian-buyers</loc><lastmod>2026-10-04</lastmod></url>
   <url><loc>https://wavlonlasers.com/blog/how-to-choose-fiber-laser-power</loc><lastmod>2026-12-20</lastmod></url>
-  <url><loc>https://wavlonlasers.com/blog/nitrogen-oxygen-air-fiber-laser-cutting</loc><lastmod>2026-10-14</lastmod></url>
+  <url><loc>https://wavlonlasers.com/blog/nitrogen-oxygen-air-fiber-laser-cutting</loc><lastmod>2026-12-20</lastmod></url>
   <url><loc>https://wavlonlasers.com/blog/double-vs-triple-chuck-tube-laser</loc><lastmod>2026-10-14</lastmod></url>
   <url><loc>https://wavlonlasers.com/blog/prepare-dxf-step-files-laser-cutting</loc><lastmod>2026-10-14</lastmod></url>
   <url><loc>https://wavlonlasers.com/blog/fiber-laser-site-preparation-checklist</loc><lastmod>2026-10-14</lastmod></url>
@@ -367,7 +367,7 @@
   <url><loc>https://wavlonlasers.com/blog/fiber-laser-operator-training-handover</loc><lastmod>2026-10-14</lastmod></url>
   <url><loc>https://wavlonlasers.com/fiber-laser-cutting-usa</loc><lastmod>2026-10-15</lastmod></url>
   <url><loc>https://wavlonlasers.com/blog/fiber-laser-machine-cost</loc><lastmod>2026-12-20</lastmod></url>
-<url><loc>https://wavlonlasers.com/blog/fiber-laser-vs-plasma</loc><lastmod>2026-10-14</lastmod></url>
+<url><loc>https://wavlonlasers.com/blog/fiber-laser-vs-plasma</loc><lastmod>2026-12-20</lastmod></url>
 <url><loc>https://wavlonlasers.com/blog/fiber-laser-buy-vs-outsource</loc><lastmod>2026-12-20</lastmod></url>
   <url><loc>https://wavlonlasers.com/resources/fiber-laser-cutting-thickness-speed-chart</loc><lastmod>2026-12-20</lastmod></url>
   <url><loc>https://wavlonlasers.com/resources/fiber-laser-operating-cost-calculator</loc><lastmod>2026-12-20</lastmod></url>
@@ -375,4 +375,6 @@
   <url><loc>https://wavlonlasers.com/blog/fiber-laser-machine-prices-canada-2027</loc><lastmod>2026-12-20</lastmod></url>
   <url><loc>https://wavlonlasers.com/resources/fiber-laser-roi-payback-calculator</loc><lastmod>2026-12-20</lastmod></url>
   <url><loc>https://wavlonlasers.com/blog/3kw-vs-6kw-vs-12kw-vs-20kw-fiber-laser</loc><lastmod>2026-12-20</lastmod></url>
+  <url><loc>https://wavlonlasers.com/blog/max-photonics-vs-raycus-vs-ipg</loc><lastmod>2026-12-20</lastmod></url>
+  <url><loc>https://wavlonlasers.com/resources/nitrogen-consumption-cost-calculator</loc><lastmod>2026-12-20</lastmod></url>
 </urlset>
