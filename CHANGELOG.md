@@ -784,3 +784,7 @@ Added Bodor/HSG/Wavlon and Chinese/European buying guides, updated financing wit
 ### 2026-12-21 — Codex — Canadian laser service and preventive maintenance
 
 Updated service and MAX Photonics source support, seven referring pages, sitemap, interactive maintenance log and printable PDF. SEO passed on 84 routes. Tested mobile and desktop, reset, progress and one-page Letter print. Branch codex/week7-canadian-service from 50cd9e3 for PR deployment.
+
+### 2026-12-21 — Codex — Consumables and cutting heads
+
+Expanded the existing guide, added a cutting head comparison and filterable nozzle chart, linked nine related pages and updated sitemap. Tested store destinations, 390 and 1440 px layouts, overlapping ranges, invalid values and reset. Prepared codex/week8-consumables from 27fea65 for PR release.

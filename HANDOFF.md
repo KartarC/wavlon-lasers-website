@@ -1,3 +1,3 @@
-# Service and maintenance — December 21, 2026
+# Consumables — December 21, 2026
 
-Codex branch codex/week7-canadian-service. Check production and submit the 84-URL sitemap after merge. Regenerate the blank PDF when checklist text changes. The legacy laser source generator lacks manual service edits. Preserve them if rebuilding the catalogue.
+Codex branch codex/week8-consumables. Verify three guides and resubmit 86-route sitemap on release. Recheck Machinist’s Vault collection links and nozzle reference data if the shop changes its guide.
