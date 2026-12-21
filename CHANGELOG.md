@@ -764,3 +764,7 @@ Updated sheet category, UltraCut and tower decision guidance, homepage and autom
 ### 2026-12-20 — Codex — Canadian machine buying and regional quote paths
 
 Week 1 PR 81 merged at 6807fc0. Google accepted three indexing requests and the sitemap on Dec 20. Updated homepage and mobile framing, machines, Canada guide, regional article, tube category, MAX source and service pages plus sitemap on codex/canada-commercial-dec20. Nine form tests, regional quote navigation at 390 and 1440px and SEO checks passed. Release via PR.
+
+### 2026-12-20 — Codex — Week 3 buyer resources
+
+Added paired thickness and speed tables, CAD operating cost calculator, French Québec guide, education and buyer links and sitemap entries. WSL sample speeds are labelled as external data. Verified 81 shared navigation copies, SEO, mobile and desktop layouts, sample calculations, invalid entries and reset. Branch codex/week3-cutting-tools from 13234d1 for PR deployment.
