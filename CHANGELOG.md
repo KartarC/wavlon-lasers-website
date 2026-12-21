@@ -780,3 +780,7 @@ Added MAX vs Raycus vs IPG and nitrogen calculator pages, assets/nitrogen-cost.j
 ### 2026-12-20 — Codex — Canadian buyer comparisons and financing
 
 Added Bodor/HSG/Wavlon and Chinese/European buying guides, updated financing with assets/machine-loan.js, seven referring pages and sitemap. Checked 83 sitemap routes, local links, Edge layouts at 390 and 1440 px, loan amounts, fees, invalid values and reset. Prepared codex/week6-canadian-buyers from c75c323 for PR deployment.
+
+### 2026-12-21 — Codex — Canadian laser service and preventive maintenance
+
+Updated service and MAX Photonics source support, seven referring pages, sitemap, interactive maintenance log and printable PDF. SEO passed on 84 routes. Tested mobile and desktop, reset, progress and one-page Letter print. Branch codex/week7-canadian-service from 50cd9e3 for PR deployment.

@@ -1,3 +1,3 @@
-# Canadian buying guides — December 20, 2026
+# Service and maintenance — December 21, 2026
 
-Codex branch codex/week6-canadian-buyers. Verify two comparison pages and /financing on release and submit the 83-URL sitemap. Recheck manufacturer revisions and federal program details before changing figures. The payment example is hypothetical. Week 5 deployed and sitemap accepted.
+Codex branch codex/week7-canadian-service. Check production and submit the 84-URL sitemap after merge. Regenerate the blank PDF when checklist text changes. The legacy laser source generator lacks manual service edits. Preserve them if rebuilding the catalogue.

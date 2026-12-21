@@ -168,7 +168,7 @@
   <!-- Guides -->
   <url>
     <loc>https://wavlonlasers.com/resources</loc>
-    <lastmod>2026-12-20</lastmod>
+    <lastmod>2026-12-21</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
@@ -208,7 +208,7 @@
   <!-- Support -->
   <url>
     <loc>https://wavlonlasers.com/service</loc>
-    <lastmod>2026-12-20</lastmod>
+    <lastmod>2026-12-21</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
@@ -238,13 +238,13 @@
   <!-- Laser Sources -->
   <url>
     <loc>https://wavlonlasers.com/technologies/laser-sources</loc>
-    <lastmod>2026-12-20</lastmod>
+    <lastmod>2026-12-21</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://wavlonlasers.com/technologies/laser-sources/max-photonics</loc>
-    <lastmod>2026-12-20</lastmod>
+    <lastmod>2026-12-21</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
@@ -350,7 +350,7 @@
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
-  <url><loc>https://wavlonlasers.com/blog</loc><lastmod>2026-12-20</lastmod></url>
+  <url><loc>https://wavlonlasers.com/blog</loc><lastmod>2026-12-21</lastmod></url>
   <url><loc>https://wavlonlasers.com/blog/category/dual-exchange-tables</loc><lastmod>2026-10-04</lastmod></url>
   <url><loc>https://wavlonlasers.com/blog/dual-exchange-table-fiber-laser-cutting</loc><lastmod>2026-12-18</lastmod></url>
 <url><loc>https://wavlonlasers.com/blog/fiber-laser-buying-guide-canadian-regions</loc><lastmod>2026-12-20</lastmod></url>
@@ -362,9 +362,9 @@
   <url><loc>https://wavlonlasers.com/blog/prepare-dxf-step-files-laser-cutting</loc><lastmod>2026-10-14</lastmod></url>
   <url><loc>https://wavlonlasers.com/blog/fiber-laser-site-preparation-checklist</loc><lastmod>2026-10-14</lastmod></url>
   <url><loc>https://wavlonlasers.com/blog/laser-cut-sample-inspection-checklist</loc><lastmod>2026-10-15</lastmod></url>
-  <url><loc>https://wavlonlasers.com/blog/fiber-laser-service-request-checklist</loc></url>
-  <url><loc>https://wavlonlasers.com/blog/identify-fiber-laser-consumables</loc></url>
-  <url><loc>https://wavlonlasers.com/blog/fiber-laser-operator-training-handover</loc><lastmod>2026-10-14</lastmod></url>
+  <url><loc>https://wavlonlasers.com/blog/fiber-laser-service-request-checklist</loc><lastmod>2026-12-21</lastmod></url>
+  <url><loc>https://wavlonlasers.com/blog/identify-fiber-laser-consumables</loc><lastmod>2026-12-21</lastmod></url>
+  <url><loc>https://wavlonlasers.com/blog/fiber-laser-operator-training-handover</loc><lastmod>2026-12-21</lastmod></url>
   <url><loc>https://wavlonlasers.com/fiber-laser-cutting-usa</loc><lastmod>2026-10-15</lastmod></url>
   <url><loc>https://wavlonlasers.com/blog/fiber-laser-machine-cost</loc><lastmod>2026-12-20</lastmod></url>
 <url><loc>https://wavlonlasers.com/blog/fiber-laser-vs-plasma</loc><lastmod>2026-12-20</lastmod></url>
@@ -375,8 +375,9 @@
   <url><loc>https://wavlonlasers.com/blog/fiber-laser-machine-prices-canada-2027</loc><lastmod>2026-12-20</lastmod></url>
   <url><loc>https://wavlonlasers.com/resources/fiber-laser-roi-payback-calculator</loc><lastmod>2026-12-20</lastmod></url>
   <url><loc>https://wavlonlasers.com/blog/3kw-vs-6kw-vs-12kw-vs-20kw-fiber-laser</loc><lastmod>2026-12-20</lastmod></url>
-  <url><loc>https://wavlonlasers.com/blog/max-photonics-vs-raycus-vs-ipg</loc><lastmod>2026-12-20</lastmod></url>
+  <url><loc>https://wavlonlasers.com/blog/max-photonics-vs-raycus-vs-ipg</loc><lastmod>2026-12-21</lastmod></url>
   <url><loc>https://wavlonlasers.com/resources/nitrogen-consumption-cost-calculator</loc><lastmod>2026-12-20</lastmod></url>
   <url><loc>https://wavlonlasers.com/blog/bodor-vs-hsg-vs-wavlon-fiber-lasers-canada</loc><lastmod>2026-12-20</lastmod></url>
   <url><loc>https://wavlonlasers.com/blog/chinese-vs-european-fiber-laser-cutting-machines</loc><lastmod>2026-12-20</lastmod></url>
+  <url><loc>https://wavlonlasers.com/blog/fiber-laser-preventive-maintenance-checklist</loc><lastmod>2026-12-21</lastmod></url>
 </urlset>
