@@ -768,3 +768,7 @@ Week 1 PR 81 merged at 6807fc0. Google accepted three indexing requests and the 
 ### 2026-12-20 — Codex — Week 3 buyer resources
 
 Added paired thickness and speed tables, CAD operating cost calculator, French Québec guide, education and buyer links and sitemap entries. WSL sample speeds are labelled as external data. Verified 81 shared navigation copies, SEO, mobile and desktop layouts, sample calculations, invalid entries and reset. Branch codex/week3-cutting-tools from 13234d1 for PR deployment.
+
+### 2026-12-20 — Codex — Canadian prices, payback and power selection
+
+Added three resources and eight referring page updates, calculator script and sitemap dates. December CAD benchmarks attributed to IronPeak and Bescutter. Calculator and layout checks passed at 390 and 1440px. SEO passed across 79 routes. Branch codex/week4-canadian-pricing from 0e884f7 for PR release.

@@ -1,3 +1,3 @@
-# Week 3 buyer resources — 2026-12-20
+# Canadian equipment planning — December 20, 2026
 
-Codex branch codex/week3-cutting-tools based on Week 2 release 13234d1. Verify three new routes and 76 sitemap URLs after merge. Use configuration-specific trials for Wavlon ratings. Article figures are WSL reference ranges. Calculator defaults are examples. Québec content links to English site navigation and quote form. Week 1 indexing requests accepted Dec 20. Track Google coverage separately.
+Codex branch codex/week4-canadian-pricing. Verify three new routes and resubmit the 79-URL sitemap after release. Public prices are December 2026 third-party listings for 2027 budgets. Recheck sources before updating figures. ROI assumes steady volume and excludes financing and taxes. Week 3 deployed and sitemap accepted.
