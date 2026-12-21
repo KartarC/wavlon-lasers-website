@@ -1,5 +1,3 @@
-# Current Handoff
+# Wavlon search follow-up — 2026-12-20
 
-2026-12-18 - Codex - Week 1 Google indexing and search listings
-
-Branch codex/indexing-dec18 from a557326. Preserve PR 79 separately. After merge verify eight routes, resubmit sitemap and recheck sheet hub, UltraCut and Tower in Search Console. Compare against Nov 20-Dec 17 baseline. Google determines indexing. No tracking changes.
+Codex branch codex/canada-commercial-dec20 from 6807fc0. Verify seven routes and submit the refreshed sitemap after release. Keep PR 79 separate. Check Google indexing for sheet category, UltraCut and Tower before requesting again. Compare Canadian queries and quote events against pre-release data. Oct 1–Dec 17: fiber laser cutter canada 8 impressions, 0 clicks, average position 44. No city-level rankings established.

@@ -760,3 +760,7 @@ Append one entry per completed unit of work. Newest entries go first. This file 
 ### 2026-12-18 - Codex - Week 1 Google indexing and search listings
 
 Updated sheet category, UltraCut and tower decision guidance, homepage and automation links/copy, Double Chuck and BLT listings, dual exchange article and eight sitemap dates. Search Console initially showed the first three discovered without indexing. SEO and 390/1440px layout checks passed. Branch codex/indexing-dec18 from a557326. Production and Google follow-up pending at commit.
+
+### 2026-12-20 — Codex — Canadian machine buying and regional quote paths
+
+Week 1 PR 81 merged at 6807fc0. Google accepted three indexing requests and the sitemap on Dec 20. Updated homepage and mobile framing, machines, Canada guide, regional article, tube category, MAX source and service pages plus sitemap on codex/canada-commercial-dec20. Nine form tests, regional quote navigation at 390 and 1440px and SEO checks passed. Release via PR.
