@@ -776,3 +776,7 @@ Added three resources and eight referring page updates, calculator script and si
 ### 2026-12-20 — Codex — Source selection and cutting costs
 
 Added MAX vs Raycus vs IPG and nitrogen calculator pages, assets/nitrogen-cost.js, a worked plasma comparison, links on seven related pages and sitemap updates. SEO passed for 81 routes. Edge checks at 390 and 1440 px covered layouts, example costs, losses, invalid inputs and reset. Prepared codex/week5-source-gas-cost from dca0e76 for PR deployment.
+
+### 2026-12-20 — Codex — Canadian buyer comparisons and financing
+
+Added Bodor/HSG/Wavlon and Chinese/European buying guides, updated financing with assets/machine-loan.js, seven referring pages and sitemap. Checked 83 sitemap routes, local links, Edge layouts at 390 and 1440 px, loan amounts, fees, invalid values and reset. Prepared codex/week6-canadian-buyers from c75c323 for PR deployment.
