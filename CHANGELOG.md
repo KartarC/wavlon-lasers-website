@@ -772,3 +772,7 @@ Added paired thickness and speed tables, CAD operating cost calculator, French Q
 ### 2026-12-20 — Codex — Canadian prices, payback and power selection
 
 Added three resources and eight referring page updates, calculator script and sitemap dates. December CAD benchmarks attributed to IronPeak and Bescutter. Calculator and layout checks passed at 390 and 1440px. SEO passed across 79 routes. Branch codex/week4-canadian-pricing from 0e884f7 for PR release.
+
+### 2026-12-20 — Codex — Source selection and cutting costs
+
+Added MAX vs Raycus vs IPG and nitrogen calculator pages, assets/nitrogen-cost.js, a worked plasma comparison, links on seven related pages and sitemap updates. SEO passed for 81 routes. Edge checks at 390 and 1440 px covered layouts, example costs, losses, invalid inputs and reset. Prepared codex/week5-source-gas-cost from dca0e76 for PR deployment.
