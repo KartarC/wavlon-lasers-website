@@ -64,6 +64,24 @@
     var href=a.getAttribute('href') || '';
     if(/^tel:/i.test(href))event('contact_click',{contact_method:'phone'});
     if(/^mailto:/i.test(href))event('contact_click',{contact_method:'email'});
+    // Route store interest only to the existing GA4 destination, never Ads.
+    if (!enabled || !/^https:\/\/(www\.)?machinistsvault\.com[/?#]/i.test(href)) return;
+    try {
+      var dest = new URL(href);
+      var categories = {
+        '/': 'store',
+        '/collections/fiber-laser-parts': 'laser_parts',
+        '/collections/fiber-laser-nozzles': 'nozzles',
+        '/collections/protective-windows-oem-compatible-machinist-s-vault': 'windows',
+        '/collections/ceramic-rings-for-fiber-lasers-oem-compatible-machinist-s-vault': 'ceramics',
+        '/pages/nozzle-guide': 'nozzle_guide'
+      };
+      window.gtag('event', 'machinists_vault_click', {
+        send_to: 'G-1DD05NEHH7',
+        page_location: pageUrl(), page_referrer: safeReferrer(),
+        item_category: categories[dest.pathname] || 'other'
+      });
+    } catch (err) { /* Store navigation must work without analytics. */ }
   });
 })();
 

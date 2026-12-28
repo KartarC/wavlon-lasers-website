@@ -788,3 +788,7 @@ Updated service and MAX Photonics source support, seven referring pages, sitemap
 ### 2026-12-21 — Codex — Consumables and cutting heads
 
 Expanded the existing guide, added a cutting head comparison and filterable nozzle chart, linked nine related pages and updated sitemap. Tested store destinations, 390 and 1440 px layouts, overlapping ranges, invalid values and reset. Prepared codex/week8-consumables from 27fea65 for PR release.
+
+### 2026-12-28 — Codex — Week 9 conversion measurement
+
+Added consent-gated Machinist’s Vault clicks to assets/cookie-consent.js, tests and GTM notes on codex/week9-measurement from 3d5a369. Five tracking tests and 86-route SEO check passed. Intercepted the GA4 event with the published container in Edge before release.
