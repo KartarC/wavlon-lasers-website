@@ -792,3 +792,7 @@ Expanded the existing guide, added a cutting head comparison and filterable nozz
 ### 2026-12-28 — Codex — Week 9 conversion measurement
 
 Added consent-gated Machinist’s Vault clicks to assets/cookie-consent.js, tests and GTM notes on codex/week9-measurement from 3d5a369. Five tracking tests and 86-route SEO check passed. Intercepted the GA4 event with the published container in Edge before release.
+
+### 2026-12-28 — Codex — Week 10 discovery
+
+Added 58 related links on 19 source pages plus shared styles and sitemap dates. Verified at least four referring pages for all 19 targets. Tested 390 and 1440 layouts, consent events and all 86 sitemap routes. Prepared codex/week10-discovery from d8a52e7 for PR deployment.
