@@ -22,20 +22,17 @@
 [
   {
     "@context": "https://schema.org",
-    "@type": [
-      "LocalBusiness",
-      "Organization"
-    ],
+    "@type": "Organization",
     "@id": "https://wavlonlasers.com/#organization",
     "name": "Wavlon Lasers",
-    "alternateName": "Wavlon Lasers Inc.",
+    "alternateName": "Wavlon",
     "description": "Toronto-based supplier of industrial fiber laser cutting machines. Wavlon serves Canadian job shops and metal fabricators with ProCut, PowerCut, UltraCut, TubeCut, and tower automation systems. Canadian installation, parts, and support. Financing available.",
     "url": "https://wavlonlasers.com/",
     "logo": {
       "@type": "ImageObject",
-      "url": "https://wavlonlasers.com/assets/favicon-192.png",
-      "width": 192,
-      "height": 192
+      "url": "https://wavlonlasers.com/assets/favicon-512.png",
+      "width": 512,
+      "height": 512
     },
     "image": "https://wavlonlasers.com/assets/ultracut-shop-floor.jpg",
     "telephone": "+18882776144",
@@ -46,27 +43,26 @@
       "addressRegion": "Ontario",
       "addressCountry": "CA"
     },
-    "openingHoursSpecification": [
-      {
-        "@type": "OpeningHoursSpecification",
-        "dayOfWeek": [
-          "Monday",
-          "Tuesday",
-          "Wednesday",
-          "Thursday",
-          "Friday"
-        ],
-        "opens": "08:00",
-        "closes": "18:00"
-      }
-    ],
     "contactPoint": [
       {
         "@type": "ContactPoint",
         "telephone": "+18882776144",
         "contactType": "sales",
         "areaServed": "CA",
-        "availableLanguage": "English"
+        "availableLanguage": "English",
+        "email": "sales@wavlonlasers.com",
+        "hoursAvailable": {
+          "@type": "OpeningHoursSpecification",
+          "dayOfWeek": [
+            "Monday",
+            "Tuesday",
+            "Wednesday",
+            "Thursday",
+            "Friday"
+          ],
+          "opens": "08:00",
+          "closes": "18:00"
+        }
       },
       {
         "@type": "ContactPoint",
@@ -81,7 +77,13 @@
     },
     "sameAs": [
       "https://www.youtube.com/@WavlonLasers"
-    ]
+    ],
+    "legalName": "Wavlon Lasers Inc.",
+    "subjectOf": {
+      "@type": "WebPage",
+      "url": "https://risetekmachinery.com/wavlon-lasers/",
+      "name": "Wavlon Lasers at Rise Tek Machinery"
+    }
   },
   {
     "@context": "https://schema.org",
@@ -94,13 +96,29 @@
     "publisher": {
       "@id": "https://wavlonlasers.com/#organization"
     },
-    "potentialAction": {
-      "@type": "SearchAction",
-      "target": {
-        "@type": "EntryPoint",
-        "urlTemplate": "https://wavlonlasers.com/machines?q={search_term_string}"
-      },
-      "query-input": "required name=search_term_string"
+    "inLanguage": "en-CA"
+  },
+  {
+    "@context": "https://schema.org",
+    "@type": "WebPage",
+    "@id": "https://wavlonlasers.com/#webpage",
+    "url": "https://wavlonlasers.com/",
+    "name": "Wavlon Lasers | Fiber Laser Cutting Machines in Canada",
+    "isPartOf": {
+      "@id": "https://wavlonlasers.com/#website"
+    },
+    "about": {
+      "@id": "https://wavlonlasers.com/#organization"
+    },
+    "publisher": {
+      "@id": "https://wavlonlasers.com/#organization"
+    },
+    "inLanguage": "en-CA",
+    "mainEntity": {
+      "@id": "https://wavlonlasers.com/#organization"
+    },
+    "mentions": {
+      "@id": "https://wavlonlasers.com/#machines"
     }
   },
   {
@@ -138,7 +156,9 @@
         "name": "TubeCut Triple Chuck Heavy Duty Fiber Laser Tube Cutter (6–30 kW)",
         "url": "https://wavlonlasers.com/machines/fiber-laser-tube-cutting/triple-chuck"
       }
-    ]
+    ],
+    "@id": "https://wavlonlasers.com/#machines",
+    "numberOfItems": 5
   }
 ]
 </script>
