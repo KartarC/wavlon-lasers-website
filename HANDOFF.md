@@ -1,3 +1,3 @@
-# Week 9 — December 28, 2026
+# Discovery — December 28, 2026
 
-Codex branch codex/week9-measurement. Check the production consent asset and monitor GA4 for the first real machinists_vault_click. No container change needed.
+Codex branch codex/week10-discovery. Verify linked pages after deployment and submit sitemap. Check Google coverage separately. Consent remains unchanged.
