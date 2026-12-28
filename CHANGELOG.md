@@ -796,3 +796,7 @@ Added consent-gated Machinist’s Vault clicks to assets/cookie-consent.js, test
 ### 2026-12-28 — Codex — Week 10 discovery
 
 Added 58 related links on 19 source pages plus shared styles and sitemap dates. Verified at least four referring pages for all 19 targets. Tested 390 and 1440 layouts, consent events and all 86 sitemap routes. Prepared codex/week10-discovery from d8a52e7 for PR deployment.
+
+### 2026-12-28 — Codex — Homepage brand visibility
+
+Updated index.html title, description, visible company name, About link and organization identity. Verified the YouTube channel against the UltraCut video, 375 and 1440 px layout and 86-route SEO checks. Prepared codex/wavlon-brand-search from 396f360 for PR deployment.
