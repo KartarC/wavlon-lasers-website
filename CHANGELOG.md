@@ -800,3 +800,7 @@ Added 58 related links on 19 source pages plus shared styles and sitemap dates. 
 ### 2026-12-28 — Codex — Homepage brand visibility
 
 Updated index.html title, description, visible company name, About link and organization identity. Verified the YouTube channel against the UltraCut video, 375 and 1440 px layout and 86-route SEO checks. Prepared codex/wavlon-brand-search from 396f360 for PR deployment.
+
+### 2026-12-28 — Codex — Week 13 organization data
+
+Pushed 3fe4fe4 on codex/wavlon-identity for PR deployment. Unified the organization ID, sales number and logo on index.html, about/index.html and contact/index.html. Added page relationships, removed the unsupported machine search action and refreshed sitemap.xml. Verified 86 routes, 124 JSON-LD blocks and 512 px logo dimensions.
