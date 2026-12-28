@@ -11,3 +11,6 @@ The website replaces its direct gtag loader/config with one GTM loader and struc
 Validation: `node tools/test-analytics.cjs` checks consent refusal, single initialization/page view, URL sanitization, lead categorization, deduplication, and separation of failures/contact clicks. Existing API tests pass. Live Analytics receipt must be checked after deployment; configuration success alone does not prove receipt.
 
 Rollback: revert the website tracking commit to restore direct consent-gated GA4. Container version 2 can remain published since the reverted site will not load it. Never load both delivery paths concurrently.
+
+## 2026-12-28 • Machinist’s Vault referrals
+After analytics consent, the shared click listener uses the existing Google tag with send_to G-1DD05NEHH7 for machinists_vault_click. No new config or GTM tag. In GA4 Explore, filter Event name to machinists_vault_click and group by Page path to find referring guides. The item_category parameter is an allowlisted collection label. No destination query strings. This measures outbound interest, not orders. Keep it separate from contact_click (Contact method phone or email) and generate_lead (successful forms).

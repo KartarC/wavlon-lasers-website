@@ -4,6 +4,22 @@ const vm = require('node:vm');
 const fs = require('node:fs');
 const path = require('node:path');
 const source = fs.readFileSync(path.join(__dirname, '../assets/cookie-consent.js'), 'utf8');
+test('Vault clicks are consent gated, sanitized and separate from phone and successful leads',()=>{
+  const click=(x,href)=>x.listeners.click({target:{closest:()=>({getAttribute:()=>href})}});
+  const dest='https://machinistsvault.com/collections/fiber-laser-nozzles?email=private#private';
+  const off=boot(false); click(off,dest); assert.equal(off.window.dataLayer,undefined);
+  const x=boot(true);
+  click(x,'tel:12345'); assert.equal(x.events().at(-1).contact_method,'phone');
+  click(x,'https://machinistsvault.com.example.org/');
+  click(x,dest);
+  const store=x.window.dataLayer.filter(e=>e[0]==='event');
+  assert.equal(store.length,1);
+  assert.equal(store[0][1],'machinists_vault_click');
+  assert.equal(store[0][2].send_to,'G-1DD05NEHH7');
+  assert.equal(store[0][2].item_category,'nozzles');
+  assert.ok(!JSON.stringify(store).includes('private'));
+  assert.equal(x.events().filter(e=>e.event==='generate_lead').length,0);
+});
 function boot(consent) {
   const scripts = [], listeners = {};
   const context = {URL, Date, Object, window:{}, location:{origin:'https://wavlonlasers.com',pathname:'/contact',search:'?email=private@example.com',hash:'#private'}, localStorage:{getItem:()=>JSON.stringify({analytics:consent,marketing:false})},document:{referrer:'https://example.com/private?email=private@example.com',head:{appendChild:s=>scripts.push(s)},createElement:()=>({}),addEventListener:(n,f)=>listeners[n]=f}};
