@@ -808,3 +808,7 @@ Pushed 3fe4fe4 on codex/wavlon-identity for PR deployment. Unified the organizat
 ### 2026-12-29 — Codex — Week 15 homepage heading
 
 Pushed 2390e6f on codex/brand-heading for PR deployment. Added a persistent Wavlon Lasers span inside the single H1 in index.html and refreshed sitemap.xml. Verified all three slides at 375 and 1440 pixels and 86 SEO routes.
+
+### 2026-12-29 — Codex — Week 15 LinkedIn
+
+Homepage H1 deployed via PR 93. Verified LinkedIn against the company website and tagline. Pushed 25c1200 for PR deployment on codex/linkedin-identity. Updated Organization sameAs for index.html, about/index.html and contact/index.html and refreshed sitemap.xml. Site SEO checks passed.
