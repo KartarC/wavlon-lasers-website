@@ -804,3 +804,7 @@ Updated index.html title, description, visible company name, About link and orga
 ### 2026-12-28 — Codex — Week 13 organization data
 
 Pushed 3fe4fe4 on codex/wavlon-identity for PR deployment. Unified the organization ID, sales number and logo on index.html, about/index.html and contact/index.html. Added page relationships, removed the unsupported machine search action and refreshed sitemap.xml. Verified 86 routes, 124 JSON-LD blocks and 512 px logo dimensions.
+
+### 2026-12-29 — Codex — Week 15 homepage heading
+
+Pushed 2390e6f on codex/brand-heading for PR deployment. Added a persistent Wavlon Lasers span inside the single H1 in index.html and refreshed sitemap.xml. Verified all three slides at 375 and 1440 pixels and 86 SEO routes.

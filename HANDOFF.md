@@ -1,3 +1,3 @@
-# Week 13 — December 28, 2026
+# Week 15 — December 29, 2026
 
-Codex branch codex/wavlon-identity. After deployment check the next homepage crawl, Rise Tek indexing and the Google profile hours. Website sales availability is distinct from public business hours.
+Codex branch codex/brand-heading. Check the production H1 and confirm the official LinkedIn URL before adding it to organization data.

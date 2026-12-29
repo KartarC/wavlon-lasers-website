@@ -230,7 +230,7 @@ h1 em, h2 em, h3 em { font-style: normal; color: transparent; -webkit-text-strok
 .hero-showcase:after{content:"";position:absolute;inset:0;z-index:6;border-bottom:1px solid rgba(255,255,255,.14);box-shadow:inset 0 -140px 180px rgba(3,12,22,.24);pointer-events:none}
 .hero-three-canvas,.hero-grid{display:none}
 .hero-copy{position:absolute;z-index:8;left:clamp(36px,7vw,132px);top:51%;width:min(600px,42vw);transform:translateY(-44%);box-sizing:border-box;text-align:left}
-.hero-overline{display:flex;align-items:center;justify-content:flex-start;gap:12px;font:700 clamp(10px,.7vw,12px) var(--mono);letter-spacing:.18em;text-transform:uppercase;color:rgba(255,255,255,.76);margin:0 0 22px;text-shadow:none}.hero-overline:before{display:block;content:"";width:36px;height:2px;background:var(--blue-light);box-shadow:0 0 14px rgba(60,137,255,.6)}
+.hero-overline{display:flex;align-items:center;justify-content:flex-start;gap:12px;font:700 clamp(10px,.7vw,12px) var(--mono);letter-spacing:.18em;text-transform:uppercase;color:rgba(255,255,255,.76);margin:0 0 22px;text-shadow:none}.hero-brand{font:800 clamp(16px,1.35vw,24px)/1.2 var(--display);letter-spacing:-.02em;text-transform:none;color:white;white-space:nowrap}#heroOverline{border-left:1px solid #ffffff75;padding-left:12px;line-height:1.4}.hero-overline:before{display:block;content:"";width:36px;height:2px;background:var(--blue-light);box-shadow:0 0 14px rgba(60,137,255,.6)}
 .hero-h1{font-family:var(--display);font-size:clamp(3.2rem,5vw,6.2rem);line-height:.9;font-weight:780;letter-spacing:-.055em;color:#fff;text-shadow:0 8px 34px rgba(0,0,0,.26);margin:0 0 26px;max-width:100%}.hero-h1 .hw{display:block;transform-origin:0 100%;backface-visibility:hidden}.hero-h1 .blue{color:#80adff}
 .hero-body{display:flex;flex-direction:column;align-items:flex-start;gap:14px}.hero-scene-kicker{display:block;font:700 11px var(--mono);letter-spacing:.2em;text-transform:uppercase;color:#80adff}.hero-scene-copy{display:block;margin:0;max-width:48ch;font:400 clamp(14px,1vw,17px)/1.65 var(--body);color:rgba(255,255,255,.74)}.hero-cta{display:flex;gap:12px;flex-wrap:wrap;justify-content:flex-start;margin-top:10px}
 .hero-cta .btn-primary,.hero-cta .btn-ghost{min-height:46px;padding:12px 22px;border-radius:4px;font:700 11px var(--mono);letter-spacing:.08em;text-transform:uppercase}.hero-cta .btn-primary{background:#fff;color:#10233a;border:1px solid #fff}.hero-cta .btn-primary:hover{background:#dfe9f6;border-color:#dfe9f6}.hero-cta .btn-ghost{background:transparent;color:#fff;border:1px solid rgba(255,255,255,.46);backdrop-filter:none}.hero-cta .btn-ghost:hover{background:rgba(255,255,255,.1);border-color:#fff}
@@ -328,7 +328,7 @@ h1 em, h2 em, h3 em { font-style: normal; color: transparent; -webkit-text-strok
   .hero-showcase:before { background:linear-gradient(180deg,rgba(5,16,28,.82) 0%,rgba(5,16,28,.58) 34%,rgba(5,16,28,.08) 58%,rgba(5,16,28,.84) 100%); }
   .hero-copy { left:22px; right:22px; top:42px; width:auto; transform:none; text-align:left; }
   .hero-overline { justify-content:flex-start; margin-bottom:14px; font-size:10px; line-height:1.45; }
-  .hero-overline:before { width:24px; }
+  .hero-overline:before { display:none; } .hero-overline{gap:9px;letter-spacing:.09em} #heroOverline{padding-left:9px}
   .hero-h1 { font-size: clamp(2.65rem, 12vw, 4rem); line-height: .9; margin-bottom: 18px; max-width:100%; }
   .hero-h1 .hw { display: block; }
   .hero-body { align-items:flex-start; gap:10px; }
@@ -479,7 +479,7 @@ h1 em, h2 em, h3 em { font-style: normal; color: transparent; -webkit-text-strok
   <div class="hero-inner">
     <div class="hero-showcase" id="heroShowcase" role="region" aria-roledescription="carousel" aria-label="Wavlon laser machine portfolio">
             <div class="hero-scenes" aria-live="polite">
-        <div class="hero-scene is-active" data-scene="portfolio" data-tag="Portfolio" data-overline="Wavlon Lasers · Toronto, Canada" data-title-one="Fiber Laser" data-title-two="Cutting Machines." data-kicker="Complete machine portfolio" data-copy="Compare sheet metal and tube lasers for your shop. Ask for a Canadian quote with delivery, installation and training priced separately." data-link-label="Explore All Machines" data-link-href="/machines/">
+        <div class="hero-scene is-active" data-scene="portfolio" data-tag="Portfolio" data-overline="Toronto, Canada" data-title-one="Fiber Laser" data-title-two="Cutting Machines." data-kicker="Complete machine portfolio" data-copy="Compare sheet metal and tube lasers for your shop. Ask for a Canadian quote with delivery, installation and training priced separately." data-link-label="Explore All Machines" data-link-href="/machines/">
           <img class="hero-scene-art" src="/assets/hero-scene-portfolio-v6.webp" alt="Single real Wavlon UltraCut laser system presented on a premium industrial showroom floor" width="1672" height="941" fetchpriority="high" decoding="async"/>
         </div>
         <div class="hero-scene" data-scene="sheet" data-tag="Sheet Lasers" data-overline="ProCut &#183; PowerCut &#183; UltraCut" data-title-one="Sheet Laser" data-title-two="Cutting Systems." data-kicker="Fiber laser sheet cutting" data-copy="Three production-ready platforms spanning open-bed flexibility, enclosed cutting, and high-power exchange tables." data-link-label="Explore Sheet Lasers" data-link-href="/machines/fiber-laser-sheet-cutting/">
@@ -490,8 +490,8 @@ h1 em, h2 em, h3 em { font-style: normal; color: transparent; -webkit-text-strok
         </div>
       </div>
       <div class="hero-copy">
-        <p class="hero-overline" id="heroOverline">Wavlon Lasers · Toronto, Canada</p>
         <h1 class="hero-h1" id="heroH1">
+          <span class="hero-overline"><span class="hero-brand">Wavlon Lasers</span> <span id="heroOverline">Toronto, Canada</span></span>
           <span class="hw" id="heroTitleOne">Fiber Laser</span>
           <span class="hw blue" id="heroTitleTwo">Cutting Machines.</span>
         </h1>
